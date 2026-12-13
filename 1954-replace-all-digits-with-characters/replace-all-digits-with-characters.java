@@ -10,13 +10,6 @@ class Solution {
             ch[i] = (char) (ch[i - 1] + (ch[i] - '0'));
         }
 
-        StringBuilder sb = new StringBuilder();
-
-        for (char c : ch) {
-
-            sb.append(c);
-        }
-
-        return sb.toString();
+        return new String(ch);
     }
 }
